@@ -1,0 +1,1 @@
+This is a project I'm developing under my full-stack learning journey that I'm doing from odinproject.It aims to implement the stuff learnt till now while following the given instructions. 
